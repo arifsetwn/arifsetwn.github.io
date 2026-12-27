@@ -8,6 +8,8 @@ Saya adalah Dosen, Peneliti, dan Konsultan Pendidikan Vokasi di **Program Studi 
 
 Fokus kerja dan riset saya berakar pada integrasi teknologi mutakhir ke dalam proses belajar-mengajar: mulai dari penerapan **Kecerdasan Artifisial (AI) & Generative AI** sebagai tutor interaktif, pengembangan media **Virtual Reality (VR) & Augmented Reality (AR)**, hingga perancangan arsitektur aplikasi web & mobile untuk pendidikan yang adaptif.
 
+Curriculum Vitae lengkap dapat dilihat dan diunduh di sini: **[Unduh CV (PDF)](/cv.pdf)**.
+
 ---
 
 ### Riwayat Pendidikan
