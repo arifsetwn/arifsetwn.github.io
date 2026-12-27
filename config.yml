@@ -73,6 +73,9 @@ params:
           url: "https://www.linkedin.com/in/arifsetiawan90/"
         - name: google scholar
           url: "https://scholar.google.com/citations?hl=id&user=l1JmHE8AAAAJ"
+        - name: scopus
+          title: "Scopus"
+          url: "https://www.scopus.com/authid/detail.uri?authorId=58390404800"
         - name: github
           url: "https://github.com/arifsetwn"
 

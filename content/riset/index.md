@@ -6,7 +6,7 @@ hidemeta: true
 
 Riset saya berfokus pada titik temu antara **Kecerdasan Artifisial (AI)**, **Media Imersif (VR/AR)**, dan **Desain Pengalaman Belajar (Learning Experience Design)** untuk mendukung pembelajaran yang lebih personal, adaptif, dan mudah diakses.
 
-Daftar publikasi dan sitasi lengkap dapat dilihat di [Google Scholar](https://scholar.google.com/citations?hl=id&user=l1JmHE8AAAAJ). Repositori kode, media, dan modul terbuka tersedia di [GitHub](https://github.com/arifsetwn).
+Daftar publikasi dan sitasi lengkap dapat dilihat di [Google Scholar](https://scholar.google.com/citations?hl=id&user=l1JmHE8AAAAJ), [ORCID](https://orcid.org/0000-0001-5203-4796), dan [Scopus](https://www.scopus.com/authid/detail.uri?authorId=58390404800). Repositori kode, media, dan modul terbuka tersedia di [GitHub](https://github.com/arifsetwn).
 
 ---
 
