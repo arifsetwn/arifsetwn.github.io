@@ -86,8 +86,8 @@ params:
         hiddenInSingle: true
     label:
       text: "Arif Setiawan"
-      icon: favicon.ico
-      iconHeight: 18
+      icon: avatar-icon.png
+      iconHeight: 26
 
 markup:
     goldmark:
